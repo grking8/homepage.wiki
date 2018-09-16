@@ -1,6 +1,4 @@
-# Installation
-
-### Linux
+## Linux
 
 - Clone the repository `git clone https://github.com/family-guy/homepage.git`
 - Install Jekyll, e.g. on Ubuntu (as superuser)
@@ -17,7 +15,7 @@
 - `jekyll serve`
 - Navigate to `http://localhost:4000` in the browser, you should see the landing page
 
-### macOS
+## macOS
 
 - Clone the repository `git clone https://github.com/family-guy/homepage.git`
 - Install system command line tools `xcode-select --install`
