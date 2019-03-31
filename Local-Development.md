@@ -1,4 +1,6 @@
-## Linux
+## Setup
+
+### Linux
 
 - Clone the repository `git clone https://github.com/family-guy/homepage.git`
 - Install Jekyll, e.g. on Ubuntu (as superuser)
@@ -15,7 +17,7 @@
 - `jekyll serve`
 - Navigate to `http://localhost:4000` in the browser, you should see the landing page
 
-## macOS
+### macOS
 
 - Clone the repository `git clone https://github.com/family-guy/homepage.git`
 - Install system command line tools `xcode-select --install`
@@ -26,3 +28,20 @@
 - `cd /path/to/homepage`
 - `jekyll serve`
 - Navigate to `http://localhost:4000` in a browser, you should see the landing page
+
+## Installing gem packages
+
+If when running `jekyll serve` you get gem not found error, e.g.
+
+```
+Could not find <gem-name> in any of the sources (Bundler::GemNotFound)
+```
+
+Can check the gem is missing with `gem query --local`. If it is missing,
+
+- `sudo gem install <gem-name>` (without version number)
+- Add <gem-name> to `Gemfile`
+- `bundle install`
+- `jekyll serve`
+- If above does not work, try `bundle exec jekyll serve`
+
