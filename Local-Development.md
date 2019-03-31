@@ -40,7 +40,7 @@ Could not find <gem-name> in any of the sources (Bundler::GemNotFound)
 Can check the gem is missing with `gem query --local`. If it is missing,
 
 - `sudo gem install <gem-name>` (without version number)
-- Add <gem-name> to `Gemfile`
+- Add `<gem-name>` to `Gemfile`
 - `bundle install`
 - `jekyll serve`
 - If above does not work, try `bundle exec jekyll serve`
