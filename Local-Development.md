@@ -30,7 +30,7 @@ docker run --name homepage-dev --publish 4000:4000 --publish 35729:35729 \
 
 
 
-## Troubleshooting
+### Troubleshooting
 
 If when running `jekyll serve` you get gem not found error, e.g.
 
