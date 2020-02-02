@@ -7,7 +7,7 @@
 - From the project root, `docker build --tag homepage-dev . --file Dockerfile.dev`
 - With the image built, start a container 
 
-```docker
+```bash
 docker run --name homepage-dev --publish 4000:4000 --publish 35729:35729 \
 --volume /path/to/homepage:/homepage --rm homepage-dev
 ```
@@ -18,7 +18,7 @@ docker run --name homepage-dev --publish 4000:4000 --publish 35729:35729 \
 
 ### Create a new post
 
-- Find an image using Google Advanced Search, filtering on images with usage right `free to use or share`
+- Find an image using Google Advanced Search, filtering on images with usage right `"free to use or share"`
 - Download the image to `/path/to/image/`
 - `script/create-post.sh "<post-title>" /path/to/image`
 - Navigate to post in browser
