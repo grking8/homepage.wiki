@@ -28,7 +28,14 @@ docker run --name homepage-dev --publish 4000:4000 --publish 35729:35729 \
 - Add `<tag_1> ... <tag_n>` to front matter of the post
 - `script/create-tag.sh <tag_1> ... <tag_n>`
 
+### Viewing site on a mobile device
 
+If your development machine and mobile device are connected to the same local network, e.g. to the same WiFi router, it is possible to view your changes on the mobile device:
+
+- Determine the private / local IP address of your development machine
+    - `ifconfig | grep "inet " | grep -v 127.0.0.1` to display the IP addresses of the devices on the network
+    - One of the displayed IP addresses is the development machine's
+    - On the mobile device, try each IP address at port 4000 until you see the site
 
 ### Troubleshooting
 
